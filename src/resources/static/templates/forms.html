@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Registration</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../extra.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Customer Registration</h1>
+    <p>Welcome to Our Restaurant</p>
+</header>
+
+<nav>
+    <a href="../index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="forms.html">Customer Form</a>
+</nav>
+
+<main>
+    <section>
+        <h2>Customer Details Form</h2>
+
+        <form onsubmit="return submitForm(event)">
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" pattern="[0-9]{10}"
+                   placeholder="Enter 10 digit number" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" placeholder="Enter email" required>
+
+            <label for="address">Address:</label>
+            <textarea id="address" rows="3"
+                      placeholder="Enter your address" required></textarea>
+
+            <fieldset class="choice">
+                <legend>Gender</legend>
+
+                <label>
+                    <input type="radio" name="gender" value="Male" required>
+                    Male
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" value="Female">
+                    Female
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" value="Other">
+                    Other
+                </label>
+            </fieldset>
+
+            <label for="food">Favourite Food:</label>
+            <select id="food" required>
+                <option value="">Select Food</option>
+                <option>Pizza</option>
+                <option>Burger</option>
+                <option>Pasta</option>
+                <option>Sandwich</option>
+                <option>Cold Coffee</option>
+            </select>
+
+            <button type="submit">Submit</button>
+
+            <p id="message" class="message"></p>
+
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Restaurant Management System</p>
+</footer>
+
+<script>
+    function submitForm(event) {
+        event.preventDefault();
+
+        let name = document.getElementById("name").value;
+
+        document.getElementById("message").textContent =
+            "Thank you, " + name + "! Your form has been submitted successfully.";
+
+        document.getElementById("message").className = "message ok";
+
+        return false;
+    }
+</script>
+
+</body>
+</html>

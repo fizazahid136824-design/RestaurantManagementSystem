@@ -1,0 +1,157 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #29201c;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #ffb36b;
+    font-size: 17px;
+}
+
+/* Navigation */
+nav {
+    background-color: #e87524;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #29201c;
+}
+
+/* Main Sections */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+section h2 {
+    color: #d95d12;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ffb36b;
+    padding-bottom: 10px;
+}
+
+/* Food Menu */
+.menu-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.food-item {
+    background-color: #fff3e8;
+    border: 1px solid #f3c6a5;
+    border-radius: 10px;
+    padding: 20px;
+    width: 190px;
+    text-align: center;
+}
+
+.food-item h3 {
+    color: #783b18;
+    margin-bottom: 12px;
+}
+
+.food-item p {
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+button {
+    background-color: #e87524;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #b94d0b;
+}
+
+/* Cart */
+#cart-items {
+    padding-left: 25px;
+    margin-bottom: 15px;
+}
+
+#cart-items li {
+    margin-bottom: 10px;
+}
+
+section h3 {
+    margin: 15px 0;
+}
+
+/* Lists */
+section ul,
+section ol {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+/* Footer */
+footer {
+    background-color: #29201c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .food-item {
+        width: 100%;
+    }
+}
